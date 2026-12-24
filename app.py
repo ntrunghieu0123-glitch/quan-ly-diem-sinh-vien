@@ -175,5 +175,5 @@ plt.close(fig)
 st.divider()
 
 st.caption(
-    "Người tạo ứng dụng: [Họ và tên của bạn] | MSSV: [Mã số sinh viên]"
+    "Người tạo ứng dụng: Nguyễn Trung Hiếu | MSSV: 044208006173"
 )
